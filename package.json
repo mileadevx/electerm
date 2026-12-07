@@ -80,7 +80,7 @@
     "electron-builder": "26.15.7",
     "filesize": "10.1.6",
     "filesize-parser": "1.5.1",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "ironrdp-wasm": "1.1.0",
     "lodash-es": "^4.17.21",
     "manate": "2.0.3",
