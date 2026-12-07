@@ -106,7 +106,7 @@
     "@electerm/ssh2": "1.22.0",
     "@xterm/headless": "6.1.0-beta.292",
     "axios": "1.18.1",
-    "basic-ftp": "6.0.1",
+    "basic-ftp": "6.2.4",
     "commander": "12.1.0",
     "diffie-hellman": "^5.0.3",
     "electerm-sync": "2.0.1",
