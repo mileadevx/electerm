@@ -7,7 +7,7 @@ on:
 
 jobs:
   trigger-website-update:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: build
     strategy:
       matrix:

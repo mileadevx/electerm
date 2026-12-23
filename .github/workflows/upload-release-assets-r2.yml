@@ -6,7 +6,7 @@ on:
     branches: [ r2 ]
 jobs:
   upload-to-r2:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: build
     steps:
       - name: Download all release assets
