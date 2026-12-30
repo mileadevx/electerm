@@ -6,7 +6,7 @@ on:
     branches: [ r2 ]
 jobs:
   upload-to-r2:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     environment: build
     steps:
       - name: Download all release assets
