@@ -84,7 +84,7 @@
     "ironrdp-wasm": "1.1.0",
     "lodash-es": "^4.17.21",
     "manate": "2.0.3",
-    "morgan": "1.11.0",
+    "morgan": "1.12.1",
     "multer": "^2.2.0",
     "pug": "3.0.4",
     "react": "19.2.7",
